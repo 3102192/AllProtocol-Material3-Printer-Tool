@@ -6,7 +6,7 @@
 
 目前新版本到了 **1.0.35**，目前本人在用，晚点等新版本出了再打算开源。
 
-本仓库先行公开 **1.0.0 到 1.0.8** 的历史版本安装包，供下载、体验和对比。
+本仓库先行公开 **1.0.0 到 1.0.9** 的历史版本安装包，供下载、体验和对比。
 
 ## 下载历史版本
 
@@ -21,6 +21,7 @@
 | 1.0.6 | [FastPrint-1.0.6-release.apk](releases/FastPrint-1.0.6-release.apk) |
 | 1.0.7 | [FastPrint-1.0.7-release.apk](releases/FastPrint-1.0.7-release.apk) |
 | 1.0.8 | [FastPrint-1.0.8-release.apk](releases/FastPrint-1.0.8-release.apk) |
+| 1.0.9 | [FastPrint-1.0.9-release.apk](releases/FastPrint-1.0.9-release.apk) |
 
 ## 主要功能
 
